@@ -4,6 +4,22 @@ const { normaliseEmail, ensurePassword, requireFields } = require('../../shared/
 const AppError = require('../../shared/AppError');
 const cartService = require('../cart/cart.service');
 
+/**
+ * Regenerate the session to prevent session fixation and cross-user data leakage.
+ * Guest cart is preserved across regeneration so it can be merged into the user's cart.
+ */
+function regenerateSession(req) {
+  return new Promise((resolve, reject) => {
+    const guestCart = Array.isArray(req.session.cart) ? [...req.session.cart] : [];
+    req.session.regenerate((err) => {
+      if (err) return reject(err);
+      // Restore guest cart so mergeGuestCartIntoUser can consume it
+      req.session.cart = guestCart;
+      resolve();
+    });
+  });
+}
+
 async function register(payload, req) {
   requireFields(payload, ['firstName', 'lastName', 'email', 'password']);
   const email = normaliseEmail(payload.email);
@@ -17,6 +33,7 @@ async function register(payload, req) {
     passwordHash: await hashPassword(password),
     role: 'customer'
   });
+  await regenerateSession(req);
   req.session.userId = String(user._id);
   req.session.role = user.role;
   await cartService.mergeGuestCartIntoUser(req, user._id);
@@ -30,6 +47,7 @@ async function login(payload, req) {
   if (!user || !user.active || !(await verifyPassword(String(payload.password), user.passwordHash))) {
     throw new AppError('Email or password is incorrect.', 401);
   }
+  await regenerateSession(req);
   req.session.userId = String(user._id);
   req.session.role = user.role;
   await cartService.mergeGuestCartIntoUser(req, user._id);
