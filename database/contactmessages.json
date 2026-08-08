@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "66f000000000000000000050",
+    "name": "Maya Wilson",
+    "email": "maya.wilson@example.test",
+    "subject": "Gift recommendation",
+    "message": "I need a fragrance gift for a summer wedding and would appreciate a recommendation.",
+    "status": "new",
+    "createdAt": "2026-07-08T09:10:00.000Z",
+    "updatedAt": "2026-07-08T09:10:00.000Z"
+  },
+  {
+    "_id": "66f000000000000000000051",
+    "name": "Oliver James",
+    "email": "oliver.james@example.test",
+    "subject": "Order packaging",
+    "message": "Can the Rose and Oud Gift Duo include a handwritten message card?",
+    "status": "in-progress",
+    "createdAt": "2026-07-09T13:25:00.000Z",
+    "updatedAt": "2026-07-09T14:00:00.000Z"
+  },
+  {
+    "_id": "66f000000000000000000052",
+    "name": "Priya Shah",
+    "email": "priya.shah@example.test",
+    "subject": "Fragrance concentration",
+    "message": "What is the difference between the Eau de Parfum and Extrait products in your collection?",
+    "status": "resolved",
+    "createdAt": "2026-07-10T16:45:00.000Z",
+    "updatedAt": "2026-07-11T09:20:00.000Z"
+  }
+]

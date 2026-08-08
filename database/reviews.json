@@ -1,0 +1,110 @@
+[
+  {
+    "_id": "66f000000000000000000046",
+    "user": "66f000000000000000000029",
+    "product": "66f00000000000000000000c",
+    "rating": 5,
+    "title": "Soft, modern rose",
+    "comment": "Rose Velvet is elegant rather than overly sweet. The cedar drydown lasted through the afternoon.",
+    "verifiedPurchase": true,
+    "status": "approved",
+    "createdAt": "2026-07-05T10:00:00.000Z",
+    "updatedAt": "2026-07-05T10:00:00.000Z"
+  },
+  {
+    "_id": "66f000000000000000000047",
+    "user": "66f00000000000000000002a",
+    "product": "66f00000000000000000000d",
+    "rating": 5,
+    "title": "Excellent evening fragrance",
+    "comment": "Royal Oud feels rich and refined. One spray was enough for a formal dinner.",
+    "verifiedPurchase": true,
+    "status": "approved",
+    "createdAt": "2026-07-06T11:30:00.000Z",
+    "updatedAt": "2026-07-06T11:30:00.000Z"
+  },
+  {
+    "_id": "66f000000000000000000048",
+    "user": "66f00000000000000000002b",
+    "product": "66f00000000000000000000e",
+    "rating": 4,
+    "title": "Bright and easy to wear",
+    "comment": "Citrus Muse is fresh without smelling sharp. I would choose it for work and travel.",
+    "verifiedPurchase": true,
+    "status": "approved",
+    "createdAt": "2026-07-07T09:15:00.000Z",
+    "updatedAt": "2026-07-07T09:15:00.000Z"
+  },
+  {
+    "_id": "66f000000000000000000049",
+    "user": "66f000000000000000000029",
+    "product": "66f000000000000000000017",
+    "rating": 5,
+    "title": "Useful discovery set",
+    "comment": "The sample wardrobe made it easy to compare families before buying a full bottle.",
+    "verifiedPurchase": true,
+    "status": "approved",
+    "createdAt": "2026-07-08T15:20:00.000Z",
+    "updatedAt": "2026-07-08T15:20:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000004a",
+    "user": "66f00000000000000000002a",
+    "product": "66f000000000000000000013",
+    "rating": 4,
+    "title": "Dry woody profile",
+    "comment": "Cedar Atlas is clean and professional. The juniper opening is especially good.",
+    "verifiedPurchase": false,
+    "status": "approved",
+    "createdAt": "2026-07-09T12:10:00.000Z",
+    "updatedAt": "2026-07-09T12:10:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000004b",
+    "user": "66f00000000000000000002b",
+    "product": "66f000000000000000000014",
+    "rating": 5,
+    "title": "Beautiful summer scent",
+    "comment": "Neroli Dawn is bright, calm and very wearable in warm weather.",
+    "verifiedPurchase": false,
+    "status": "approved",
+    "createdAt": "2026-07-10T16:40:00.000Z",
+    "updatedAt": "2026-07-10T16:40:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000004c",
+    "user": "66f000000000000000000029",
+    "product": "66f00000000000000000000a",
+    "rating": 5,
+    "title": "My everyday favourite",
+    "comment": "Aurelia Bloom has a clear jasmine heart and the pear keeps it light.",
+    "verifiedPurchase": false,
+    "status": "approved",
+    "createdAt": "2026-07-11T08:30:00.000Z",
+    "updatedAt": "2026-07-11T08:30:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000004d",
+    "user": "66f00000000000000000002a",
+    "product": "66f000000000000000000010",
+    "rating": 4,
+    "title": "Warm and long lasting",
+    "comment": "Velvet Ember develops slowly and the amberwood remains noticeable for hours.",
+    "verifiedPurchase": false,
+    "status": "approved",
+    "createdAt": "2026-07-11T18:00:00.000Z",
+    "updatedAt": "2026-07-11T18:00:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000004e",
+    "user": "66f00000000000000000002b",
+    "product": "66f000000000000000000012",
+    "rating": 4,
+    "title": "Quietly sophisticated",
+    "comment": "Iris Veil is ideal for the office and never feels overpowering.",
+    "verifiedPurchase": false,
+    "status": "pending",
+    "createdAt": "2026-07-12T10:00:00.000Z",
+    "updatedAt": "2026-07-12T10:00:00.000Z"
+  }
+]

@@ -1,0 +1,8 @@
+import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { api } from '../api/http';
+import PageHero from '../components/PageHero';
+import LoadingState, { EmptyState, ErrorState } from '../components/States';
+import useDocumentTitle from '../hooks/useDocumentTitle';
+
+export default function Orders(){useDocumentTitle('My Orders');const[orders,setOrders]=useState([]);const[loading,setLoading]=useState(true);const[error,setError]=useState('');useEffect(()=>{api('/orders').then(d=>setOrders(d.orders)).catch(e=>setError(e.message)).finally(()=>setLoading(false))},[]);return<><PageHero compact eyebrow="Customer records" title="My orders">Orders are read from the database and restricted to the currently authenticated user.</PageHero><section className="section"><div className="container">{loading?<LoadingState/>:error?<ErrorState message={error}/>:!orders.length?<EmptyState title="No orders yet" action={<Link className="btn primary" to="/shop">Start shopping</Link>}>Your confirmed orders will appear here.</EmptyState>:<div className="order-list">{orders.map(order=><article className="order-row" key={order._id}><div><span className={`status ${order.status}`}>{order.status}</span><h2>{order.orderNumber}</h2><p>{new Date(order.createdAt).toLocaleString()} · {order.items.reduce((n,i)=>n+i.quantity,0)} item(s)</p></div><div className="order-thumbs">{order.items.slice(0,3).map(item=><img key={item.product} src={`/images/${item.image}`} alt=""/>)}</div><strong>£{Number(order.total).toFixed(2)}</strong><Link className="btn secondary" to={`/account/orders/${order._id}`}>View order</Link></article>)}</div>}</div></section></>}

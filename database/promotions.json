@@ -1,0 +1,51 @@
+[
+  {
+    "_id": "66f000000000000000000064",
+    "name": "Welcome to Luxe",
+    "code": "WELCOME10",
+    "description": "10% off a first order, up to £20.",
+    "discountType": "percentage",
+    "discountValue": 10,
+    "maximumDiscount": 20,
+    "minimumSubtotal": 40,
+    "startsAt": "2026-01-01T00:00:00.000Z",
+    "endsAt": "2026-12-31T23:59:59.000Z",
+    "active": true,
+    "featured": true,
+    "productIds": []
+  },
+  {
+    "_id": "66f000000000000000000065",
+    "name": "Gift Wardrobe Event",
+    "code": "LUXEGIFT",
+    "description": "£12 off eligible gift sets when the basket reaches £100.",
+    "discountType": "fixed",
+    "discountValue": 12,
+    "maximumDiscount": 12,
+    "minimumSubtotal": 100,
+    "startsAt": "2026-07-01T00:00:00.000Z",
+    "endsAt": "2026-09-30T23:59:59.000Z",
+    "active": true,
+    "featured": true,
+    "productIds": [
+      "66f000000000000000000017",
+      "66f000000000000000000018",
+      "66f000000000000000000019"
+    ]
+  },
+  {
+    "_id": "66f000000000000000000066",
+    "name": "Complimentary Delivery",
+    "code": "FREESHIP",
+    "description": "Complimentary standard delivery on baskets over £50.",
+    "discountType": "free-delivery",
+    "discountValue": 0,
+    "maximumDiscount": 0,
+    "minimumSubtotal": 50,
+    "startsAt": "2026-01-01T00:00:00.000Z",
+    "endsAt": "2026-12-31T23:59:59.000Z",
+    "active": true,
+    "featured": false,
+    "productIds": []
+  }
+]

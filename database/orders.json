@@ -1,0 +1,156 @@
+[
+  {
+    "_id": "66f00000000000000000003c",
+    "orderNumber": "LP-260701-A1B2",
+    "user": "66f000000000000000000029",
+    "items": [
+      {
+        "product": "66f00000000000000000000c",
+        "sku": "LP-ROS-050",
+        "name": "Rose Velvet",
+        "image": "product-rose.png",
+        "unitPrice": 52,
+        "quantity": 1,
+        "lineTotal": 52
+      },
+      {
+        "product": "66f000000000000000000017",
+        "sku": "LP-DIS-008",
+        "name": "Discovery Wardrobe",
+        "image": "collection-gifts.png",
+        "unitPrice": 38,
+        "quantity": 1,
+        "lineTotal": 38
+      }
+    ],
+    "subtotal": 90,
+    "discount": 9,
+    "delivery": 0,
+    "total": 81,
+    "promotionCode": "WELCOME10",
+    "status": "delivered",
+    "paymentMethod": "card-demo",
+    "shippingAddress": {
+      "fullName": "Amelia Hart",
+      "line1": "18 Green Lane",
+      "line2": "",
+      "city": "Birmingham",
+      "postcode": "B1 1AA",
+      "country": "United Kingdom"
+    },
+    "stockRestored": false,
+    "createdAt": "2026-07-01T12:15:00.000Z",
+    "updatedAt": "2026-07-04T15:10:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000003d",
+    "orderNumber": "LP-260703-C3D4",
+    "user": "66f00000000000000000002a",
+    "items": [
+      {
+        "product": "66f00000000000000000000d",
+        "sku": "LP-OUD-075",
+        "name": "Royal Oud",
+        "image": "product-oud.png",
+        "unitPrice": 76,
+        "quantity": 1,
+        "lineTotal": 76
+      }
+    ],
+    "subtotal": 76,
+    "discount": 0,
+    "delivery": 0,
+    "total": 76,
+    "promotionCode": "",
+    "status": "dispatched",
+    "paymentMethod": "card-demo",
+    "shippingAddress": {
+      "fullName": "Daniel Reed",
+      "line1": "42 Cedar Court",
+      "line2": "Apartment 7",
+      "city": "Coventry",
+      "postcode": "CV1 2AB",
+      "country": "United Kingdom"
+    },
+    "stockRestored": false,
+    "createdAt": "2026-07-03T16:30:00.000Z",
+    "updatedAt": "2026-07-04T09:00:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000003e",
+    "orderNumber": "LP-260706-E5F6",
+    "user": "66f00000000000000000002b",
+    "items": [
+      {
+        "product": "66f00000000000000000000e",
+        "sku": "LP-CIT-050",
+        "name": "Citrus Muse",
+        "image": "product-citrus.png",
+        "unitPrice": 46,
+        "quantity": 2,
+        "lineTotal": 92
+      },
+      {
+        "product": "66f000000000000000000011",
+        "sku": "LP-AQU-050",
+        "name": "Aqua Drift",
+        "image": "product-aqua.png",
+        "unitPrice": 44,
+        "quantity": 1,
+        "lineTotal": 44
+      }
+    ],
+    "subtotal": 136,
+    "discount": 0,
+    "delivery": 0,
+    "total": 136,
+    "promotionCode": "",
+    "status": "processing",
+    "paymentMethod": "card-demo",
+    "shippingAddress": {
+      "fullName": "Sofia Khan",
+      "line1": "9 Market Street",
+      "line2": "",
+      "city": "Wolverhampton",
+      "postcode": "WV1 3AD",
+      "country": "United Kingdom"
+    },
+    "stockRestored": false,
+    "createdAt": "2026-07-06T10:45:00.000Z",
+    "updatedAt": "2026-07-06T10:45:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000003f",
+    "orderNumber": "LP-260625-G7H8",
+    "user": "66f000000000000000000029",
+    "items": [
+      {
+        "product": "66f00000000000000000000b",
+        "sku": "LP-NOI-075",
+        "name": "Midnight Noir",
+        "image": "product-noir.png",
+        "unitPrice": 64,
+        "quantity": 1,
+        "lineTotal": 64
+      }
+    ],
+    "subtotal": 64,
+    "discount": 0,
+    "delivery": 4.99,
+    "total": 68.99,
+    "promotionCode": "",
+    "status": "cancelled",
+    "paymentMethod": "card-demo",
+    "shippingAddress": {
+      "fullName": "Amelia Hart",
+      "line1": "18 Green Lane",
+      "line2": "",
+      "city": "Birmingham",
+      "postcode": "B1 1AA",
+      "country": "United Kingdom"
+    },
+    "stockRestored": true,
+    "createdAt": "2026-06-25T09:25:00.000Z",
+    "updatedAt": "2026-06-25T10:00:00.000Z"
+  }
+]

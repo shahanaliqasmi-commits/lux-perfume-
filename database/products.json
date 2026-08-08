@@ -1,0 +1,807 @@
+[
+  {
+    "_id": "66f00000000000000000000a",
+    "sku": "LP-AUR-050",
+    "name": "Aurelia Bloom",
+    "slug": "aurelia-bloom",
+    "family": "66f000000000000000000001",
+    "brand": "Luxe Atelier",
+    "concentration": "Eau de Parfum",
+    "sizeMl": 50,
+    "gender": "Feminine",
+    "price": 58,
+    "compareAtPrice": 72,
+    "stock": 24,
+    "lowStockThreshold": 8,
+    "image": "product-aurelia.png",
+    "gallery": [
+      "product-aurelia.png"
+    ],
+    "featured": true,
+    "active": true,
+    "intensity": "Medium",
+    "occasions": [
+      "day",
+      "romantic",
+      "celebration"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "notes": {
+      "top": [
+        "Pear",
+        "Mandarin"
+      ],
+      "heart": [
+        "Jasmine",
+        "Orange Blossom"
+      ],
+      "base": [
+        "Amber",
+        "White Musk"
+      ]
+    },
+    "shortDescription": "A radiant jasmine fragrance softened by pear and warm amber.",
+    "description": "Aurelia Bloom opens with juicy pear before a luminous jasmine heart settles into smooth amber and white musk. Designed as an elegant everyday signature with enough warmth for evening occasions.",
+    "ratingAverage": 4.2,
+    "ratingCount": 8,
+    "createdAt": "2026-06-01T00:00:00Z",
+    "updatedAt": "2026-06-01T00:00:00Z"
+  },
+  {
+    "_id": "66f00000000000000000000b",
+    "sku": "LP-NOI-075",
+    "name": "Midnight Noir",
+    "slug": "midnight-noir",
+    "family": "66f000000000000000000004",
+    "brand": "Luxe Atelier",
+    "concentration": "Parfum",
+    "sizeMl": 75,
+    "gender": "Unisex",
+    "price": 64,
+    "compareAtPrice": 79,
+    "stock": 18,
+    "lowStockThreshold": 8,
+    "image": "product-noir.png",
+    "gallery": [
+      "product-noir.png"
+    ],
+    "featured": true,
+    "active": true,
+    "intensity": "Bold",
+    "occasions": [
+      "evening",
+      "formal",
+      "date-night"
+    ],
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "notes": {
+      "top": [
+        "Black Pepper",
+        "Bergamot"
+      ],
+      "heart": [
+        "Vanilla Orchid",
+        "Cacao"
+      ],
+      "base": [
+        "Musk",
+        "Amber Resin"
+      ]
+    },
+    "shortDescription": "Dark spice, vanilla and musk with a confident evening trail.",
+    "description": "Midnight Noir balances black pepper and bergamot with a rich vanilla-cacao heart. Amber resin and musk create a long, polished finish for formal evenings and statement occasions.",
+    "ratingAverage": 4.3,
+    "ratingCount": 11,
+    "createdAt": "2026-06-02T00:00:00Z",
+    "updatedAt": "2026-06-02T00:00:00Z"
+  },
+  {
+    "_id": "66f00000000000000000000c",
+    "sku": "LP-ROS-050",
+    "name": "Rose Velvet",
+    "slug": "rose-velvet",
+    "family": "66f000000000000000000001",
+    "brand": "Maison Luxe",
+    "concentration": "Eau de Parfum",
+    "sizeMl": 50,
+    "gender": "Feminine",
+    "price": 52,
+    "compareAtPrice": 64,
+    "stock": 32,
+    "lowStockThreshold": 8,
+    "image": "product-rose.png",
+    "gallery": [
+      "product-rose.png"
+    ],
+    "featured": true,
+    "active": true,
+    "intensity": "Medium",
+    "occasions": [
+      "romantic",
+      "wedding",
+      "day"
+    ],
+    "seasons": [
+      "spring",
+      "autumn"
+    ],
+    "notes": {
+      "top": [
+        "Lychee",
+        "Pink Pepper"
+      ],
+      "heart": [
+        "Damask Rose",
+        "Peony"
+      ],
+      "base": [
+        "Cedar",
+        "Cashmere Musk"
+      ]
+    },
+    "shortDescription": "Velvety rose, lychee and cedar with modern softness.",
+    "description": "Rose Velvet presents rose without heaviness. Sparkling lychee and pink pepper lead into petals, while cedar and cashmere musk give the fragrance a clean, contemporary finish.",
+    "ratingAverage": 4.4,
+    "ratingCount": 14,
+    "createdAt": "2026-06-03T00:00:00Z",
+    "updatedAt": "2026-06-03T00:00:00Z"
+  },
+  {
+    "_id": "66f00000000000000000000d",
+    "sku": "LP-OUD-075",
+    "name": "Royal Oud",
+    "slug": "royal-oud",
+    "family": "66f000000000000000000003",
+    "brand": "Luxe Reserve",
+    "concentration": "Extrait de Parfum",
+    "sizeMl": 75,
+    "gender": "Unisex",
+    "price": 76,
+    "compareAtPrice": 92,
+    "stock": 12,
+    "lowStockThreshold": 8,
+    "image": "product-oud.png",
+    "gallery": [
+      "product-oud.png"
+    ],
+    "featured": true,
+    "active": true,
+    "intensity": "Bold",
+    "occasions": [
+      "evening",
+      "formal",
+      "special"
+    ],
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "notes": {
+      "top": [
+        "Saffron",
+        "Cardamom"
+      ],
+      "heart": [
+        "Oud",
+        "Rose Absolute"
+      ],
+      "base": [
+        "Leather",
+        "Sandalwood"
+      ]
+    },
+    "shortDescription": "Saffron, oud and leather composed for depth and ceremony.",
+    "description": "Royal Oud is the most opulent fragrance in the collection. Saffron and cardamom introduce a textured oud and rose heart, finished with leather and sandalwood.",
+    "ratingAverage": 4.6,
+    "ratingCount": 17,
+    "createdAt": "2026-06-04T00:00:00Z",
+    "updatedAt": "2026-06-04T00:00:00Z"
+  },
+  {
+    "_id": "66f00000000000000000000e",
+    "sku": "LP-CIT-050",
+    "name": "Citrus Muse",
+    "slug": "citrus-muse",
+    "family": "66f000000000000000000002",
+    "brand": "Luxe Atelier",
+    "concentration": "Eau de Toilette",
+    "sizeMl": 50,
+    "gender": "Unisex",
+    "price": 46,
+    "compareAtPrice": null,
+    "stock": 40,
+    "lowStockThreshold": 8,
+    "image": "product-citrus.png",
+    "gallery": [
+      "product-citrus.png"
+    ],
+    "featured": true,
+    "active": true,
+    "intensity": "Light",
+    "occasions": [
+      "day",
+      "work",
+      "travel"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "notes": {
+      "top": [
+        "Bergamot",
+        "Lemon Zest"
+      ],
+      "heart": [
+        "Neroli",
+        "Green Tea"
+      ],
+      "base": [
+        "Vetiver",
+        "Blonde Woods"
+      ]
+    },
+    "shortDescription": "Bergamot, neroli and vetiver for a polished fresh start.",
+    "description": "Citrus Muse combines bright bergamot and lemon with neroli and green tea. A dry vetiver base keeps the freshness tailored rather than sweet.",
+    "ratingAverage": 4.7,
+    "ratingCount": 20,
+    "createdAt": "2026-06-05T00:00:00Z",
+    "updatedAt": "2026-06-05T00:00:00Z"
+  },
+  {
+    "_id": "66f00000000000000000000f",
+    "sku": "LP-MUS-050",
+    "name": "Soft Musk",
+    "slug": "soft-musk",
+    "family": "66f000000000000000000005",
+    "brand": "Maison Luxe",
+    "concentration": "Eau de Parfum",
+    "sizeMl": 50,
+    "gender": "Unisex",
+    "price": 49,
+    "compareAtPrice": null,
+    "stock": 27,
+    "lowStockThreshold": 8,
+    "image": "product-musk.png",
+    "gallery": [
+      "product-musk.png"
+    ],
+    "featured": false,
+    "active": true,
+    "intensity": "Soft",
+    "occasions": [
+      "day",
+      "work",
+      "relaxed"
+    ],
+    "seasons": [
+      "all-season"
+    ],
+    "notes": {
+      "top": [
+        "Aldehydes",
+        "Pear Skin"
+      ],
+      "heart": [
+        "Iris",
+        "Cotton Musk"
+      ],
+      "base": [
+        "Sandalwood",
+        "Ambrette"
+      ]
+    },
+    "shortDescription": "Clean cotton musk, iris and sandalwood for close-to-skin comfort.",
+    "description": "Soft Musk is understated and quietly refined. Airy aldehydes and pear skin meet iris and cotton musk before melting into sandalwood and ambrette.",
+    "ratingAverage": 4.8,
+    "ratingCount": 23,
+    "createdAt": "2026-06-06T00:00:00Z",
+    "updatedAt": "2026-06-06T00:00:00Z"
+  },
+  {
+    "_id": "66f000000000000000000010",
+    "sku": "LP-VEL-075",
+    "name": "Velvet Ember",
+    "slug": "velvet-ember",
+    "family": "66f000000000000000000004",
+    "brand": "Luxe Reserve",
+    "concentration": "Eau de Parfum",
+    "sizeMl": 75,
+    "gender": "Unisex",
+    "price": 69,
+    "compareAtPrice": 84,
+    "stock": 16,
+    "lowStockThreshold": 8,
+    "image": "product-velvet.png",
+    "gallery": [
+      "product-velvet.png"
+    ],
+    "featured": true,
+    "active": true,
+    "intensity": "Bold",
+    "occasions": [
+      "evening",
+      "date-night",
+      "celebration"
+    ],
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "notes": {
+      "top": [
+        "Plum",
+        "Cinnamon"
+      ],
+      "heart": [
+        "Tonka Bean",
+        "Heliotrope"
+      ],
+      "base": [
+        "Amberwood",
+        "Vanilla"
+      ]
+    },
+    "shortDescription": "Plum, tonka and amberwood with a glowing gourmand character.",
+    "description": "Velvet Ember layers dark plum and cinnamon over tonka and heliotrope. Amberwood and vanilla create a warm, lingering finish without becoming overly sugary.",
+    "ratingAverage": 4.2,
+    "ratingCount": 26,
+    "createdAt": "2026-06-07T00:00:00Z",
+    "updatedAt": "2026-06-07T00:00:00Z"
+  },
+  {
+    "_id": "66f000000000000000000011",
+    "sku": "LP-AQU-050",
+    "name": "Aqua Drift",
+    "slug": "aqua-drift",
+    "family": "66f000000000000000000002",
+    "brand": "Luxe Atelier",
+    "concentration": "Eau de Toilette",
+    "sizeMl": 50,
+    "gender": "Masculine",
+    "price": 44,
+    "compareAtPrice": null,
+    "stock": 35,
+    "lowStockThreshold": 8,
+    "image": "product-aqua.png",
+    "gallery": [
+      "product-aqua.png"
+    ],
+    "featured": true,
+    "active": true,
+    "intensity": "Light",
+    "occasions": [
+      "day",
+      "sport",
+      "travel"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "notes": {
+      "top": [
+        "Sea Salt",
+        "Lime"
+      ],
+      "heart": [
+        "Mint",
+        "Lavender"
+      ],
+      "base": [
+        "Cedar",
+        "Mineral Musk"
+      ]
+    },
+    "shortDescription": "Sea salt, mint and cedar with an effortless coastal freshness.",
+    "description": "Aqua Drift captures mineral air and cool mint over aromatic lavender. Cedar and mineral musk provide structure for an easy daytime fragrance.",
+    "ratingAverage": 4.3,
+    "ratingCount": 29,
+    "createdAt": "2026-06-08T00:00:00Z",
+    "updatedAt": "2026-06-08T00:00:00Z"
+  },
+  {
+    "_id": "66f000000000000000000012",
+    "sku": "LP-IRI-050",
+    "name": "Iris Veil",
+    "slug": "iris-veil",
+    "family": "66f000000000000000000005",
+    "brand": "Maison Luxe",
+    "concentration": "Eau de Parfum",
+    "sizeMl": 50,
+    "gender": "Feminine",
+    "price": 55,
+    "compareAtPrice": null,
+    "stock": 21,
+    "lowStockThreshold": 8,
+    "image": "product-musk.png",
+    "gallery": [
+      "product-musk.png"
+    ],
+    "featured": false,
+    "active": true,
+    "intensity": "Soft",
+    "occasions": [
+      "work",
+      "day",
+      "formal"
+    ],
+    "seasons": [
+      "all-season"
+    ],
+    "notes": {
+      "top": [
+        "Violet Leaf",
+        "Pink Pepper"
+      ],
+      "heart": [
+        "Iris Butter",
+        "Rosewater"
+      ],
+      "base": [
+        "Suede",
+        "White Musk"
+      ]
+    },
+    "shortDescription": "Powdery iris and suede with a clean, tailored finish.",
+    "description": "Iris Veil pairs cool violet leaf with refined iris butter and rosewater. A suede and white musk base makes it ideal for office and formal daytime wear.",
+    "ratingAverage": 4.4,
+    "ratingCount": 32,
+    "createdAt": "2026-06-09T00:00:00Z",
+    "updatedAt": "2026-06-09T00:00:00Z"
+  },
+  {
+    "_id": "66f000000000000000000013",
+    "sku": "LP-CED-075",
+    "name": "Cedar Atlas",
+    "slug": "cedar-atlas",
+    "family": "66f000000000000000000003",
+    "brand": "Luxe Reserve",
+    "concentration": "Eau de Parfum",
+    "sizeMl": 75,
+    "gender": "Masculine",
+    "price": 62,
+    "compareAtPrice": 74,
+    "stock": 20,
+    "lowStockThreshold": 8,
+    "image": "product-oud.png",
+    "gallery": [
+      "product-oud.png"
+    ],
+    "featured": false,
+    "active": true,
+    "intensity": "Medium",
+    "occasions": [
+      "work",
+      "evening",
+      "travel"
+    ],
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "notes": {
+      "top": [
+        "Grapefruit",
+        "Juniper"
+      ],
+      "heart": [
+        "Atlas Cedar",
+        "Clary Sage"
+      ],
+      "base": [
+        "Vetiver",
+        "Oakmoss"
+      ]
+    },
+    "shortDescription": "Dry cedar, juniper and vetiver with architectural clarity.",
+    "description": "Cedar Atlas opens briskly before settling into a dry cedar and sage heart. Vetiver and oakmoss create a sophisticated, grounded base.",
+    "ratingAverage": 4.6,
+    "ratingCount": 35,
+    "createdAt": "2026-06-10T00:00:00Z",
+    "updatedAt": "2026-06-10T00:00:00Z"
+  },
+  {
+    "_id": "66f000000000000000000014",
+    "sku": "LP-NER-050",
+    "name": "Neroli Dawn",
+    "slug": "neroli-dawn",
+    "family": "66f000000000000000000002",
+    "brand": "Maison Luxe",
+    "concentration": "Eau de Parfum",
+    "sizeMl": 50,
+    "gender": "Unisex",
+    "price": 51,
+    "compareAtPrice": null,
+    "stock": 29,
+    "lowStockThreshold": 8,
+    "image": "product-citrus.png",
+    "gallery": [
+      "product-citrus.png"
+    ],
+    "featured": false,
+    "active": true,
+    "intensity": "Medium",
+    "occasions": [
+      "day",
+      "wedding",
+      "holiday"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "notes": {
+      "top": [
+        "Bitter Orange",
+        "Petitgrain"
+      ],
+      "heart": [
+        "Neroli",
+        "Jasmine Tea"
+      ],
+      "base": [
+        "Musk",
+        "Cypress"
+      ]
+    },
+    "shortDescription": "Neroli and jasmine tea brightened by bitter orange.",
+    "description": "Neroli Dawn is sunny but composed, blending bitter orange and petitgrain with neroli and jasmine tea. Musk and cypress keep the drydown elegant.",
+    "ratingAverage": 4.7,
+    "ratingCount": 38,
+    "createdAt": "2026-06-11T00:00:00Z",
+    "updatedAt": "2026-06-11T00:00:00Z"
+  },
+  {
+    "_id": "66f000000000000000000015",
+    "sku": "LP-AMR-075",
+    "name": "Amber Saffron",
+    "slug": "amber-saffron",
+    "family": "66f000000000000000000004",
+    "brand": "Luxe Reserve",
+    "concentration": "Extrait de Parfum",
+    "sizeMl": 75,
+    "gender": "Unisex",
+    "price": 82,
+    "compareAtPrice": 96,
+    "stock": 10,
+    "lowStockThreshold": 8,
+    "image": "product-velvet.png",
+    "gallery": [
+      "product-velvet.png"
+    ],
+    "featured": false,
+    "active": true,
+    "intensity": "Bold",
+    "occasions": [
+      "evening",
+      "formal",
+      "special"
+    ],
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "notes": {
+      "top": [
+        "Saffron",
+        "Blood Orange"
+      ],
+      "heart": [
+        "Amber Accord",
+        "Rose"
+      ],
+      "base": [
+        "Benzoin",
+        "Cedar"
+      ]
+    },
+    "shortDescription": "Saffron and benzoin wrapped in a glowing amber accord.",
+    "description": "Amber Saffron has a rich, resinous profile with a bright blood orange opening. Rose softens the amber heart while benzoin and cedar give lasting depth.",
+    "ratingAverage": 4.8,
+    "ratingCount": 41,
+    "createdAt": "2026-06-12T00:00:00Z",
+    "updatedAt": "2026-06-12T00:00:00Z"
+  },
+  {
+    "_id": "66f000000000000000000016",
+    "sku": "LP-GAR-050",
+    "name": "Gardenia Pearl",
+    "slug": "gardenia-pearl",
+    "family": "66f000000000000000000001",
+    "brand": "Maison Luxe",
+    "concentration": "Eau de Parfum",
+    "sizeMl": 50,
+    "gender": "Feminine",
+    "price": 57,
+    "compareAtPrice": null,
+    "stock": 22,
+    "lowStockThreshold": 8,
+    "image": "product-aurelia.png",
+    "gallery": [
+      "product-aurelia.png"
+    ],
+    "featured": false,
+    "active": true,
+    "intensity": "Medium",
+    "occasions": [
+      "romantic",
+      "wedding",
+      "celebration"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "notes": {
+      "top": [
+        "Pear Blossom",
+        "Mandarin"
+      ],
+      "heart": [
+        "Gardenia",
+        "Tuberose"
+      ],
+      "base": [
+        "Vanilla Musk",
+        "Sandalwood"
+      ]
+    },
+    "shortDescription": "Creamy gardenia and tuberose lifted by pear blossom.",
+    "description": "Gardenia Pearl balances opulent white flowers with fresh pear blossom and mandarin. Vanilla musk and sandalwood make the finish soft and wearable.",
+    "ratingAverage": 4.2,
+    "ratingCount": 44,
+    "createdAt": "2026-06-13T00:00:00Z",
+    "updatedAt": "2026-06-13T00:00:00Z"
+  },
+  {
+    "_id": "66f000000000000000000017",
+    "sku": "LP-DIS-008",
+    "name": "Discovery Wardrobe",
+    "slug": "discovery-wardrobe",
+    "family": "66f000000000000000000006",
+    "brand": "Luxe Atelier",
+    "concentration": "Discovery Set",
+    "sizeMl": 8,
+    "gender": "Unisex",
+    "price": 38,
+    "compareAtPrice": null,
+    "stock": 50,
+    "lowStockThreshold": 8,
+    "image": "collection-gifts.png",
+    "gallery": [
+      "collection-gifts.png"
+    ],
+    "featured": true,
+    "active": true,
+    "intensity": "Varied",
+    "occasions": [
+      "gift",
+      "travel",
+      "discovery"
+    ],
+    "seasons": [
+      "all-season"
+    ],
+    "notes": {
+      "top": [
+        "Eight 2ml Samples"
+      ],
+      "heart": [
+        "All Fragrance Families"
+      ],
+      "base": [
+        "Reusable Presentation Box"
+      ]
+    },
+    "shortDescription": "Eight signature scents in a presentation-ready discovery wardrobe.",
+    "description": "The Discovery Wardrobe includes eight 2ml sprays selected across floral, fresh, woody, oriental and musk families. A practical introduction to the collection and an easy gift.",
+    "ratingAverage": 4.3,
+    "ratingCount": 10,
+    "createdAt": "2026-06-14T00:00:00Z",
+    "updatedAt": "2026-06-14T00:00:00Z"
+  },
+  {
+    "_id": "66f000000000000000000018",
+    "sku": "LP-DUO-100",
+    "name": "Rose & Oud Gift Duo",
+    "slug": "rose-oud-gift-duo",
+    "family": "66f000000000000000000006",
+    "brand": "Luxe Reserve",
+    "concentration": "Gift Set",
+    "sizeMl": 100,
+    "gender": "Unisex",
+    "price": 118,
+    "compareAtPrice": 138,
+    "stock": 14,
+    "lowStockThreshold": 8,
+    "image": "gift-set.png",
+    "gallery": [
+      "gift-set.png"
+    ],
+    "featured": true,
+    "active": true,
+    "intensity": "Bold",
+    "occasions": [
+      "gift",
+      "wedding",
+      "special"
+    ],
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "notes": {
+      "top": [
+        "Rose Velvet 50ml"
+      ],
+      "heart": [
+        "Royal Oud 50ml"
+      ],
+      "base": [
+        "Gift Box",
+        "Message Card"
+      ]
+    },
+    "shortDescription": "A contrasting floral-and-oud pairing in a luxury gift box.",
+    "description": "This gift duo pairs the softness of Rose Velvet with the depth of Royal Oud. It arrives in a presentation box with a complimentary message card.",
+    "ratingAverage": 4.4,
+    "ratingCount": 13,
+    "createdAt": "2026-06-15T00:00:00Z",
+    "updatedAt": "2026-06-15T00:00:00Z"
+  },
+  {
+    "_id": "66f000000000000000000019",
+    "sku": "LP-FRE-100",
+    "name": "Fresh Escape Gift Duo",
+    "slug": "fresh-escape-gift-duo",
+    "family": "66f000000000000000000006",
+    "brand": "Luxe Atelier",
+    "concentration": "Gift Set",
+    "sizeMl": 100,
+    "gender": "Unisex",
+    "price": 84,
+    "compareAtPrice": 94,
+    "stock": 19,
+    "lowStockThreshold": 8,
+    "image": "collection-fresh.png",
+    "gallery": [
+      "collection-fresh.png"
+    ],
+    "featured": false,
+    "active": true,
+    "intensity": "Light",
+    "occasions": [
+      "gift",
+      "travel",
+      "day"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "notes": {
+      "top": [
+        "Citrus Muse 50ml"
+      ],
+      "heart": [
+        "Aqua Drift 50ml"
+      ],
+      "base": [
+        "Travel Pouches"
+      ]
+    },
+    "shortDescription": "Two bright fresh fragrances for travel and warm-weather gifting.",
+    "description": "Fresh Escape combines Citrus Muse and Aqua Drift in a lightweight gift presentation. The pair covers polished citrus and mineral marine freshness.",
+    "ratingAverage": 4.6,
+    "ratingCount": 16,
+    "createdAt": "2026-06-16T00:00:00Z",
+    "updatedAt": "2026-06-16T00:00:00Z"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "_id": "66f000000000000000000001",
+    "name": "Floral",
+    "slug": "floral",
+    "description": "Petal-led compositions built around rose, jasmine, iris and luminous fruits.",
+    "image": "collection-floral.png",
+    "displayOrder": 1,
+    "active": true
+  },
+  {
+    "_id": "66f000000000000000000002",
+    "name": "Fresh",
+    "slug": "fresh",
+    "description": "Bright citrus, aromatic herbs and marine notes for a crisp, clean signature.",
+    "image": "collection-fresh.png",
+    "displayOrder": 2,
+    "active": true
+  },
+  {
+    "_id": "66f000000000000000000003",
+    "name": "Woody",
+    "slug": "woody",
+    "description": "Grounded cedar, sandalwood, vetiver and oud with polished depth.",
+    "image": "collection-oud.png",
+    "displayOrder": 3,
+    "active": true
+  },
+  {
+    "_id": "66f000000000000000000004",
+    "name": "Oriental",
+    "slug": "oriental",
+    "description": "Warm amber, spice, vanilla and resinous notes with evening intensity.",
+    "image": "product-noir.png",
+    "displayOrder": 4,
+    "active": true
+  },
+  {
+    "_id": "66f000000000000000000005",
+    "name": "Musk",
+    "slug": "musk",
+    "description": "Soft skin musks, iris and creamy woods for understated comfort.",
+    "image": "product-musk.png",
+    "displayOrder": 5,
+    "active": true
+  },
+  {
+    "_id": "66f000000000000000000006",
+    "name": "Gift Sets",
+    "slug": "gift-sets",
+    "description": "Presentation-ready perfume pairings and discovery wardrobes for gifting.",
+    "image": "collection-gifts.png",
+    "displayOrder": 6,
+    "active": true
+  }
+]

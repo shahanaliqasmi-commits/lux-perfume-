@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "66f00000000000000000005a",
+    "email": "amelia.hart@example.test",
+    "active": true,
+    "source": "home",
+    "createdAt": "2026-06-20T10:00:00.000Z",
+    "updatedAt": "2026-06-20T10:00:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000005b",
+    "email": "daniel.reed@example.test",
+    "active": true,
+    "source": "offers",
+    "createdAt": "2026-06-22T11:00:00.000Z",
+    "updatedAt": "2026-06-22T11:00:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000005c",
+    "email": "sofia.khan@example.test",
+    "active": true,
+    "source": "footer",
+    "createdAt": "2026-06-23T12:00:00.000Z",
+    "updatedAt": "2026-06-23T12:00:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000005d",
+    "email": "maya.wilson@example.test",
+    "active": true,
+    "source": "home",
+    "createdAt": "2026-07-01T13:00:00.000Z",
+    "updatedAt": "2026-07-01T13:00:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000005e",
+    "email": "oliver.james@example.test",
+    "active": true,
+    "source": "footer",
+    "createdAt": "2026-07-03T14:00:00.000Z",
+    "updatedAt": "2026-07-03T14:00:00.000Z"
+  }
+]

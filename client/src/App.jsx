@@ -1,0 +1,31 @@
+import { Routes, Route } from 'react-router-dom';
+import Layout from './components/Layout';
+import ProtectedRoute from './components/ProtectedRoute';
+import Home from './pages/Home';
+import Shop from './pages/Shop';
+import ProductDetail from './pages/ProductDetail';
+import Collections from './pages/Collections';
+import FragranceGuide from './pages/FragranceGuide';
+import Offers from './pages/Offers';
+import Reviews from './pages/Reviews';
+import About from './pages/About';
+import Contact from './pages/Contact';
+import ScentCare from './pages/ScentCare';
+import Cart from './pages/Cart';
+import Checkout from './pages/Checkout';
+import Login from './pages/Login';
+import Register from './pages/Register';
+import Account from './pages/Account';
+import Orders from './pages/Orders';
+import OrderDetail from './pages/OrderDetail';
+import NotFound from './pages/NotFound';
+import AdminLayout from './pages/admin/AdminLayout';
+import AdminDashboard from './pages/admin/AdminDashboard';
+import AdminProducts from './pages/admin/AdminProducts';
+import ProductEditor from './pages/admin/ProductEditor';
+import AdminOrders from './pages/admin/AdminOrders';
+import AdminReviews from './pages/admin/AdminReviews';
+import AdminMessages from './pages/admin/AdminMessages';
+import AdminSubscribers from './pages/admin/AdminSubscribers';
+
+export default function App(){return<Routes><Route element={<Layout/>}><Route index element={<Home/>}/><Route path="shop" element={<Shop/>}/><Route path="product/:slug" element={<ProductDetail/>}/><Route path="collections" element={<Collections/>}/><Route path="fragrance-guide" element={<FragranceGuide/>}/><Route path="offers" element={<Offers/>}/><Route path="reviews" element={<Reviews/>}/><Route path="about" element={<About/>}/><Route path="contact" element={<Contact/>}/><Route path="scent-care" element={<ScentCare/>}/><Route path="cart" element={<Cart/>}/><Route path="login" element={<Login/>}/><Route path="register" element={<Register/>}/><Route element={<ProtectedRoute/>}><Route path="checkout" element={<Checkout/>}/><Route path="account" element={<Account/>}/><Route path="account/orders" element={<Orders/>}/><Route path="account/orders/:id" element={<OrderDetail/>}/></Route><Route element={<ProtectedRoute admin/>}><Route path="admin" element={<AdminLayout/>}><Route index element={<AdminDashboard/>}/><Route path="products" element={<AdminProducts/>}/><Route path="products/new" element={<ProductEditor/>}/><Route path="products/:id" element={<ProductEditor/>}/><Route path="orders" element={<AdminOrders/>}/><Route path="reviews" element={<AdminReviews/>}/><Route path="messages" element={<AdminMessages/>}/><Route path="subscribers" element={<AdminSubscribers/>}/></Route></Route><Route path="*" element={<NotFound/>}/></Route></Routes>}

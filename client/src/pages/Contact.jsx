@@ -1,0 +1,11 @@
+import { useState } from 'react';
+import { api, imageUrl } from '../api/http';
+import PageHero from '../components/PageHero';
+import useDocumentTitle from '../hooks/useDocumentTitle';
+
+export default function Contact() {
+  useDocumentTitle('Contact');
+  const [form, setForm] = useState({ name:'', email:'', subject:'', message:'' }); const [status, setStatus] = useState(''); const [sending, setSending] = useState(false);
+  async function submit(event) { event.preventDefault(); setSending(true); setStatus(''); try { const data=await api('/engagement/contact',{method:'POST',body:form}); setStatus(data.message); setForm({name:'',email:'',subject:'',message:''}); } catch(error){setStatus(error.message);} finally{setSending(false);} }
+  return <><PageHero eyebrow="Boutique support" title="Contact Luxe Perfume">Enquiries are validated by the Express API, saved to MongoDB and made available in the administrator message queue.</PageHero><section className="section"><div className="container contact-layout"><div className="contact-visual"><img src={imageUrl('contact-boutique.png')} alt="Perfume consultation desk"/><div className="contact-details"><h2>Customer care</h2><p><strong>Email:</strong> care@luxeperfume.test</p><p><strong>Telephone:</strong> +44 121 555 0100</p><p><strong>Hours:</strong> Monday–Saturday, 09:00–18:00</p><p>Demonstration contact information for coursework testing only.</p></div></div><form className="form-card" onSubmit={submit}><h2>Send an enquiry</h2><div className="form-grid two"><label>Name<input required maxLength="120" value={form.name} onChange={(e)=>setForm({...form,name:e.target.value})}/></label><label>Email<input required type="email" value={form.email} onChange={(e)=>setForm({...form,email:e.target.value})}/></label></div><label>Subject<input required maxLength="160" value={form.subject} onChange={(e)=>setForm({...form,subject:e.target.value})}/></label><label>Message<textarea required minLength="10" maxLength="2000" rows="8" value={form.message} onChange={(e)=>setForm({...form,message:e.target.value})}/></label><button className="btn primary" disabled={sending} type="submit">{sending?'Saving enquiry…':'Send enquiry'}</button>{status&&<p className="form-note" role="status">{status}</p>}</form></div></section></>;
+}

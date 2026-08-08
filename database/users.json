@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "66f000000000000000000028",
+    "firstName": "Luxe",
+    "lastName": "Administrator",
+    "email": "admin@luxeperfume.test",
+    "passwordHash": "scrypt$00112233445566778899aabbccddeeff$f0353e65c1139486ea2ceb29b6ac4b24bd391405de6e9d967ef180b685f3e3d5b46d713982852e9be102cb61a94a8d44e663fceece7af3e4fd477d3a2ac9b5e2",
+    "role": "admin",
+    "active": true,
+    "phone": "+44 121 555 0100",
+    "createdAt": "2026-05-20T10:00:00.000Z",
+    "updatedAt": "2026-05-20T10:00:00.000Z"
+  },
+  {
+    "_id": "66f000000000000000000029",
+    "firstName": "Amelia",
+    "lastName": "Hart",
+    "email": "customer@luxeperfume.test",
+    "passwordHash": "scrypt$102132435465768798a9bacbdcedfe0f$ef4fd1b32db617bf03d2421fababde617f0b9ac6cef178dbfe3cb0ac2e21052aa199c61e3b8e33796b9907717f79cabbdd6056e58cb10dcbfb24b71ca74528a9",
+    "role": "customer",
+    "active": true,
+    "phone": "+44 7700 900111",
+    "createdAt": "2026-06-02T09:20:00.000Z",
+    "updatedAt": "2026-06-02T09:20:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000002a",
+    "firstName": "Daniel",
+    "lastName": "Reed",
+    "email": "daniel.reed@example.test",
+    "passwordHash": "scrypt$2031425364758697a8b9cadbecfd0e1f$389659b0948b899e0dff4b9bf7a9cd3642c71bdad4fae9092b46b8a7188abe10b801e2ecd9fdf99f836aad591ce36d706d5128200dc4bd6ea549e9d574b195bd",
+    "role": "customer",
+    "active": true,
+    "phone": "+44 7700 900222",
+    "createdAt": "2026-06-10T14:40:00.000Z",
+    "updatedAt": "2026-06-10T14:40:00.000Z"
+  },
+  {
+    "_id": "66f00000000000000000002b",
+    "firstName": "Sofia",
+    "lastName": "Khan",
+    "email": "sofia.khan@example.test",
+    "passwordHash": "scrypt$30415263748596a7b8c9daebfc0d1e2f$b5e0b1ea7d09a841b1be39ffda9c7df2c11f66d097642cd3811662aef610d7d04f17793df0393ab738eb7e48da50afbe8b967456901eb13a153df4cf42ab2e58",
+    "role": "customer",
+    "active": true,
+    "phone": "+44 7700 900333",
+    "createdAt": "2026-06-15T11:05:00.000Z",
+    "updatedAt": "2026-06-15T11:05:00.000Z"
+  }
+]

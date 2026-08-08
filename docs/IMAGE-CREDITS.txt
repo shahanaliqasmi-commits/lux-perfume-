@@ -1,0 +1,61 @@
+Luxe Perfume Shop — Real Local Image Credits
+
+All website images are saved locally inside the /images folder as PNG files. The HTML pages do not depend on external image URLs.
+
+Main image sources used:
+
+1. Perfume Bottles.JPG — Angela Andriot / Vetiver Aromatics, Wikimedia Commons, CC BY-SA 3.0
+   Used for: hero-perfume.png, collection-floral.png
+   Source page: https://commons.wikimedia.org/wiki/File:Perfume_Bottles.JPG
+
+2. Sample of Fragonard women's perfumes.JPG — BrokenSphere, Wikimedia Commons
+   Used for: product-aurelia.png
+   Source page: https://commons.wikimedia.org/wiki/File:Sample_of_Fragonard_women%27s_perfumes.JPG
+
+3. A close-up artistic photograph of a perfume bottle covered in water droplets... — A S M Jobaer, Wikimedia Commons, CC BY-SA 4.0
+   Used for: product-noir.png
+   Source page: https://commons.wikimedia.org/wiki/File:A_close-up_artistic_photograph_of_a_perfume_bottle_covered_in_water_droplets,_illuminated_by_dramatic_red_and_dark_lighting._02.jpg
+
+4. Scent-bottles 02.JPG — Warburg, Wikimedia Commons, CC BY-SA 3.0 / PD-self
+   Used for: product-rose.png, gift-set.png
+   Source page: https://commons.wikimedia.org/wiki/File:Scent-bottles_02.JPG
+
+5. Perfumes at Grand Bazaar, Istanbul.jpg — Slyronit, Wikimedia Commons, CC BY-SA 4.0
+   Used for: product-oud.png, collection-oud.png
+   Source page: https://commons.wikimedia.org/wiki/File:Perfumes_at_Grand_Bazaar,_Istanbul.jpg
+
+6. PENHALIGON'S Orange Blossom.jpg — Oxfordian Kissuth, Wikimedia Commons
+   Used for: product-citrus.png
+   Source page: https://commons.wikimedia.org/wiki/File:PENHALIGON%27S_Orange_Blossom.jpg
+
+7. Perfume glass bottle.jpg — Santeri Viinamäki, Wikimedia Commons, CC BY-SA 4.0
+   Used for: product-musk.png
+   Source page: https://commons.wikimedia.org/wiki/File:Perfume_glass_bottle.jpg
+
+8. Cussons perfume bottle Floral Otto.jpg — Historian 1875, Wikimedia Commons
+   Used for: product-velvet.png
+   Source page: https://commons.wikimedia.org/wiki/File:Cussons_perfume_bottle_Floral_Otto.jpg
+
+9. Perfume Bottle MET DP242904.jpg — Metropolitan Museum of Art, Wikimedia Commons
+   Used for: product-aqua.png
+   Source page: https://commons.wikimedia.org/wiki/File:Perfume_Bottle_MET_DP242904.jpg
+
+10. J.B. Filz Vienna 2007 002.jpg — Gryffindor, Wikimedia Commons, Public Domain
+    Used for: about-store.png
+    Source page: https://commons.wikimedia.org/wiki/File:J.B._Filz_Vienna_2007_002.jpg
+
+11. 2017-11-29 Sephora, MAR Shopping Algarve.JPG — Kolforn, Wikimedia Commons, CC BY-SA 4.0
+    Used for: collection-fresh.png
+    Source page: https://commons.wikimedia.org/wiki/File:2017-11-29_Sephora,_MAR_Shopping_Algarve.JPG
+
+12. Den Gamle By - Schous Sæbehus 01.jpg — Leif Jørgensen, Wikimedia Commons
+    Used for: collection-gifts.png
+    Source page: https://commons.wikimedia.org/wiki/File:Den_Gamle_By_-_Schous_S%C3%A6behus_01.jpg
+
+13. HK Central Brilliant Perfume Store July 2022 image — NAU JAG 202 HWOAM, Wikimedia Commons
+    Used for: contact-boutique.png
+    Source page: https://commons.wikimedia.org/wiki/File:HK_%E4%B8%AD%E7%92%B0_Central_%E7%9A%87%E5%90%8E%E5%A4%A7%E9%81%93%E4%B8%AD_33_Queen%27s_Road_%E8%90%AC%E9%82%A6%E8%A1%8C_Melbourne_Plaza_mall_shop_Brilliant_Beauty_Perfume_Store_July_2022_Px3_02.jpg
+
+Notes:
+- Images were resized/cropped into PNG format for local academic website use.
+- Attribution/source details are provided here for checking and academic transparency.
